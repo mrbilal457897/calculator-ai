@@ -1,55 +1,69 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.1.0 -> 0.2.0
+List of modified principles:
+  - Added VI. Code Quality Standards
+Added sections:
+  - None
+Removed sections:
+  - None
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+  - .specify/commands/sp.adr.toml: ⚠ pending
+  - .specify/commands/sp.analyze.toml: ⚠ pending
+  - .specify/commands/sp.checklist.toml: ⚠ pending
+  - .specify/commands/sp.clarify.toml: ⚠ pending
+  - .specify/commands/sp.constitution.toml: ✅ updated (this file)
+  - .specify/commands/sp.git.commit_pr.toml: ⚠ pending
+  - .specify/commands/sp.implement.toml: ⚠ pending
+  - .specify/commands/sp.phr.toml: ⚠ pending
+  - .specify/commands/sp.plan.toml: ⚠ pending
+  - .specify/commands/sp.specify.toml: ⚠ pending
+  - .specify/commands/sp.tasks.toml: ⚠ pending
+Follow-up TODOs:
+  - TODO(PROJECT_NAME): Define the formal project name. Currently using "CAL Project".
+-->
+# CAL Project Constitution
+<!-- TODO(PROJECT_NAME): Define the formal project name. Currently using "CAL Project". -->
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Test-Driven Development
+Tests MUST be written first following a TDD approach.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Modern Python Usage
+Python 3.12+ MUST be used, with type hints applied comprehensively throughout the codebase.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Code Readability
+Code MUST be clean, well-structured, and easy to read.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Architectural Decision Records (ADRs)
+All important architectural decisions MUST be documented using ADRs.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Object-Oriented Programming Principles
+Essential OOP principles, including SOLID, DRY, and KISS, MUST be adhered to.
 
-### [PRINCIPLE_6_NAME]
+### VI. Code Quality Standards
+Code MUST adhere to the following quality standards:
+- All functions MUST include type hints on parameters and return types (e.g., `def add(a: float, b: float) -> float:`).
+- All functions MUST include docstrings explaining their purpose (e.g., `"""Add two numbers and return the sum."""`).
+- PEP 8 naming conventions (e.g., `lowercase_with_underscores` for functions) MUST be followed.
+- Lines MUST be kept under 100 characters.
+- Magic numbers MUST NOT be used; named constants MUST be used instead (e.g., `if x > MAX_POWER_EXPONENT:` instead of `if x > 10:`).
 
+## Technical Stack
+- Python 3.12+ MUST be used with the UV package manager.
+- pytest MUST be used for all testing.
+- All project files MUST be managed under Git version control.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Quality Requirements
+- All project tests MUST pass successfully.
+- Codebase MUST maintain at least 80% test coverage.
+- dataclasses MUST be used for all data structures where applicable.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution outlines the foundational principles and standards for the project. Amendments to this document require review and approval. All development activities and code contributions MUST comply with the principles stated herein. The Constitution will be versioned using semantic versioning.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.2.0 | **Ratified**: 2025-11-24 | **Last Amended**: 2025-11-24
