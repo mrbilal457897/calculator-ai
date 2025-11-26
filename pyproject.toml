@@ -1,0 +1,15 @@
+[project]
+name = "calculator-ai"
+version = "0.1.0"
+description = "A basic calculator library."
+authors = [{ name = "Gemini AI", email = "gemini@google.com" }]
+requires-python = ">=3.12"
+
+[tool.uv.dev-dependencies]
+pytest = "^8.0.0"
+ruff = "^0.5.0"
+black = "^24.4.0"
+
+[build-system]
+requires = ["uv>=0.1.0"]
+build-backend = "uv.build"
